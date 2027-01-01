@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Death Adaptation FX",
+    "description": "Dark smoke and ember particles for the Death Adaptation cinematic.",
+    "uuid": "1a1d5e54-9391-4787-a72d-74472e5a0f97",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 10]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Atmospheric smoke veil and dispersal particles.",
+      "uuid": "748cba19-36d3-45b2-a066-11faa9eebfb4",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "160a12f1-8f91-4b3f-b1d0-05b36e3ef80a",
+      "version": [1, 0, 0]
+    }
+  ]
+}

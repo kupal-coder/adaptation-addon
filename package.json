@@ -1,0 +1,19 @@
+{
+  "name": "death-adaptation-addon",
+  "version": "1.0.0",
+  "description": "Death-based evolution and gradual per-source resistance for Minecraft Bedrock",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "check": "node tests/run.mjs && bash scripts/verify-pack.sh",
+    "balance": "node scripts/balance.mjs",
+    "assets": "python3 scripts/generate_assets.py",
+    "pack": "bash scripts/build-mcpack.sh",
+    "verify:pack": "bash scripts/verify-pack.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
