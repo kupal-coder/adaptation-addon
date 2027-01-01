@@ -1,0 +1,31 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Death Adaptation",
+    "description": "Every death is a chance to gradually adapt to what killed you. Subtle, permanent, per-source resistance with a dark smoke reveal.",
+    "uuid": "160a12f1-8f91-4b3f-b1d0-05b36e3ef80a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 10]
+  },
+  "modules": [
+    {
+      "name": "Death Adaptation Scripts",
+      "description": "Death attribution, randomized adaptation, persistent resistance and cinematic sequencing.",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "602387fc-5ab2-422c-a93b-b3f6c8afd6e3",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.6.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}
